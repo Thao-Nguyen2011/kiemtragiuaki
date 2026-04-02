@@ -120,7 +120,8 @@ FRONTEND_PORT=8080
 - **Name**: Nguyễn Thảo
 - **Student ID**: 20112004
 - **Class**: Class 20112004
+- **Docker Username**: thao20112004
 
 ### Contact & Repository
-- GitHub: https://github.com/Thao-Nguyen2011/kiemtragiuaki
-- Docker Hub: https://hub.docker.com/r/thao20112004
+- **GitHub**: https://github.com/Thao-Nguyen2011/kiemtragiuaki
+- **Docker Hub**: https://hub.docker.com/r/thao20112004
