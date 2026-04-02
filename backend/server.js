@@ -25,13 +25,14 @@ app.get('/health', (req, res) => {
   res.status(200).json({ status: 'ok', service: APP_NAME });
 });
 
-// Personal Info Endpoint
+// Personal Info Endpoint - Returns student information
 app.get('/about', (req, res) => {
   res.status(200).json({
     studentName: 'Nguyễn Thảo',
     studentId: '20112004',
     class: 'Class 20112004',
-    message: 'Welcome to ' + APP_NAME
+    message: 'Welcome to ' + APP_NAME,
+    timestamp: new Date().toISOString()
   });
 });
 
